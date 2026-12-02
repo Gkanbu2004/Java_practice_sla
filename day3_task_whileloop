@@ -1,23 +1,30 @@
 import java.io.*;
 import java.util.*;
-class whileloop{
+class download{
 public static void main(String [] args){
 int price=5000;
 Scanner sc=new Scanner(System.in);
-while(price>=0){
+while(price>0){
 System.out.println("Enter the product name:");
 String name=sc.next();
 System.out.println("Enter the product price");
 int product_price=sc.nextInt();
 if(product_price>price){
-System.out.println(" please Enter less than balance Amt");
+System.out.println(" please Enter less than or equal to balance amt ");
 continue;
 }
-price-=product_price;
-System.out.println("balance amt:"+price);	
+if(product_price<=0){
+System.out.println("Enter the valid amt");
+continue;
 }
+
+
+price-=product_price;
+System.out.println("balance amt:"+price);
 if(price==0){
 System.out.println("budget completed");
-}
+
+	}
+
 }
 }
