@@ -2,23 +2,24 @@ import java.io.*;
 import java.util.*;
 class day5task_Amstrong{
 public static void main(String [] args){
-int ams=0;
 Scanner sc=new Scanner(System.in);
-System.out.println("Enter the number");
-int n=sc.nextInt(); //153
-int org=n;
-while(n>0){        // 153>=0
-int digit=n%10;  // 153%10=>3
-ams+=(digit*digit*digit); //ams=0+3*3*3=27;
-n=n/10;  // 153/10 =15;
+System.out.println("Enter the Starting value:");
+int start=sc.nextInt();
+System.out.println("Enter the Ending value:");
+int end=sc.nextInt();
+for(int i=start;i<end;i++){
+int Ams=0;
+
+int duplicate=i;
+while(duplicate>0){
+int digit=duplicate%10;    
+ Ams+=(digit*digit*digit);
+duplicate=duplicate/10;
+}
+if(i==Ams){
+System.out.println(Ams);
+}
+}
+}
 }
 
-
-if(org==ams){
-System.out.println(org+" is"+" Amstrong Number");
-}
-else{
-System.out.println(org+" is"+" not Amstrong");
-}
-}
-}
