@@ -1,0 +1,92 @@
+//no parameter no return type
+/*import java.io.*;
+class Demo{
+ public void Odd(){
+  int a=20;
+  if(a%2==0){
+System.out.println("Even");
+}
+else{
+System.out.println("odd");
+
+}
+}
+}
+
+class Sample2{
+  public static void main(String [] args){
+  Demo d=new Demo();
+  d.Odd();
+}
+}
+*/
+
+//No parameter with return type
+
+/*import java.io.*;
+class Demo{
+  public String odd(){
+  int a=11;
+  if(a%2==0){
+    return "even";
+}
+else{
+  return "odd";
+}
+}
+}
+class Sample2{
+ public static void main(String [] args){
+   Demo d=new Demo();
+   String result=d.odd();
+   System.out.println(result);
+}
+}
+*/
+
+//with parameter no return type
+/*import java.io.*;
+class Demo{
+  public void odd(String X,String Y){
+  int a=22;
+  if(a%2==0){
+   System.out.println(X);
+}
+else{
+System.out.println(Y);
+}
+}
+}
+class Sample2{
+ public static void main(String [] args){
+   Demo d=new Demo();
+   String e="Even";
+String o="Odd";
+   d.odd(e,o);
+   
+}
+}
+*/
+//with parameter with returntype
+import java.io.*;
+class Demo{
+  public String odd(String X,String Y,int a){
+  if(a%2==0){
+  return X;
+}
+else{
+return Y;
+}
+}
+}
+class Sample2{
+ public static void main(String [] args){
+   Demo d=new Demo();
+   String e="Even";
+String o="Odd";
+int a=103;
+  String result= d.odd(e,o,a);
+   System.out.println(result);
+}
+}
+
