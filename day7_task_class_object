@@ -1,0 +1,53 @@
+/*import java.io.*;
+import java.util.*;
+class Branches{
+ String type;
+ String branch;
+ public void getdetails(){
+ Scanner sc=new Scanner(System.in);
+ System.out.println("Type:");
+ type=sc.next();
+ System.out.println("branch:");
+branch=sc.next();
+}
+public void display(){
+ System.out.println("Type:"+type);
+System.out.println("Branch:"+branch);
+}
+}
+class Bank{
+ public static void main(String args[]){
+ Branches b=new Branches();
+ b.getdetails();
+ b.display();
+}
+}
+*/
+
+
+import java.io.*;
+import java.util.*;
+class Type{
+ String name;
+ int side;
+ public void getdetails(){
+  Scanner sc=new Scanner(System.in);
+  System.out.println("Enter the Shape name");
+  name=sc.next();
+  System.out.println("Enter shape side:");
+  side=sc.nextInt();
+}
+ public void displaydetails(){
+   System.out.println("Shape name:"+name);
+    System.out.println("there are "+side+" sides");
+}
+}
+class Shape{
+  public static void main(String args[]){
+   Type t=new Type();
+   t.getdetails();
+   t.displaydetails();
+}
+}
+
+  
