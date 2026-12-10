@@ -1,0 +1,35 @@
+class Multilevel0{
+ int a,b,c;
+ public void initialize(){
+ a=10;
+b=20;
+
+}
+public void Add(){
+ c=a+b;
+System.out.println("Addition of a and b:"+c);
+}
+}
+class Multilevel1 extends Multilevel0{
+ public void Sub(){
+ c=a-b;
+System.out.println("Sub of and b:"+c);
+}
+}
+class Multilevel2 extends Multilevel1{
+ public void Mul(){
+ c=a*b;
+ System.out.println("Multiple of a and b:"+c);
+
+}
+}
+class Multilevel3{
+ public static void main(String [] args){
+ Multilevel2 m2=new Multilevel2();
+ m2.initialize();
+ m2.Add();
+ m2.Sub();
+m2.Mul();
+}
+}
+ 
