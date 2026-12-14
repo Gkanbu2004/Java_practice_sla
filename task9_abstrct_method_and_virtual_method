@@ -1,0 +1,65 @@
+//Abstrct method:
+
+/*import java.io.*;
+abstract class Angle{
+  public abstract void area();
+  public abstract void implement();
+}
+class rectangle extends Angle{
+   int l,b;
+   public void area(){
+     l=10;
+      b=5;
+}
+ public void implement(){
+    int a=l*b;
+    System.out.println("Area of rectangle:"+a);
+     
+   }
+   }
+class square extends Angle{
+    int a;
+    public void area(){
+     a=10;
+    }
+public void implement(){
+    int s=4*a;
+    System.out.println("Area of square:"+s);
+
+}
+}
+class Abstract{
+   public static void main(String [] args){
+     rectangle r=new rectangle();
+     r.area();
+     r.implement();
+     square s1=new square();
+     s1.area();
+     s1.implement();
+}
+}*/
+
+
+//virtual method
+
+class Number{
+  public void case1(){
+   System.out.println("Whole number");
+}
+public void case2(){
+   System.out.println("Float number");
+}
+}
+class Number1 extends Number{
+   public void case1(){
+     System.out.println("Integer");
+}
+}
+class Abstract{
+   public static void main(String[] args){
+     Number n=new Number1();
+     n.case1();
+     n.case2();
+}
+}
+     
