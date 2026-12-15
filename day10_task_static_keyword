@@ -1,0 +1,52 @@
+// static using variable
+/*import java.util.*;
+class employee{
+   public static int count;
+   public employee(){
+   	count=0;
+   }
+   public void operation(){
+   	count+=2;
+   }
+   public void display(){
+   	System.out.println("count is:"+count);
+	}
+}
+class staticpractice{
+	public static void main(String[] args){
+		employee e1=new employee();
+		employee e2=new employee();
+		e1.operation();
+		e1.display();
+		e2.operation();
+		e2.display();
+}
+}
+*/
+
+//static keyword using method
+import java.util.*;
+class employee{
+  public static int count;
+  public employee(){
+   count=0;
+   }
+   public void operation(){
+   count+=3;
+   }
+   public static void display(){
+   System.out.println("count is:"+count);
+}
+}	
+class staticpractice{
+	public static void main(String[] args){
+		employee e1=new employee();
+		employee e2=new employee();
+		e1.operation();
+		//e1.display();
+		e2.operation();
+		//e2.display();
+               employee.display();
+}
+}
+
