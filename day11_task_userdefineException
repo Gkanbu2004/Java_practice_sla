@@ -1,0 +1,27 @@
+import java.io.*;
+import java.util.*;
+class Userdefineexception extends Exception{
+   public Userdefineexception(String ms){
+     super(ms);
+}
+}
+class Userdefine{
+  public static void main(String [] args){
+    Scanner sc=new Scanner(System.in);
+    System.out.println("Enter your age:");
+    int age=sc.nextInt();
+try{
+    if(age>=18){
+       System.out.println("Elgible for vote");
+}
+
+else{
+      Userdefineexception u=new Userdefineexception("not eligible for vote");
+      throw u;
+}
+}
+catch(Userdefineexception ex){
+System.out.println(ex.getMessage());
+}
+}
+}
