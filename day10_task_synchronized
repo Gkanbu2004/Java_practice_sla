@@ -1,0 +1,99 @@
+/*import java.io.*;
+class students{
+   public synchronized void count(String msg){
+    try{
+          for(int i=1;i<=10;i++){
+System.out.println(msg+i);
+Thread.sleep(1000);
+}
+}
+catch(Exception e){
+        }
+
+}
+}
+class CSE extends Thread{
+  students s;
+  public void run(){
+     s.count("cse student");
+  }
+}
+class IT extends Thread{
+  students s;
+  public void run(){
+     s.count("IT student");
+  }
+}
+
+class synchronizedtask{
+   public static void main(String [] args){
+    students s1=new students();
+    CSE c=new CSE();
+    IT i=new IT();
+    c.s=s1;
+    i.s=s1;
+c.start();
+i.start();
+}
+}*/
+
+
+
+
+
+
+
+
+
+/*
+import java.io.*;
+class Watertank{
+   int water=5000;
+   public synchronized void takewater(String name,int c_water){
+        System.out.println( name+"is taking water");
+        if(water>=c_water){
+       water-=c_water;
+      System.out.println(name+ "is take water"+c_water+"ltr");
+System.out.println("Remaining water"+water);
+
+}
+else{
+System.out.println("not enough water");
+}
+ 
+}
+}
+
+class person1 extends Thread{
+    public Watertank w1;
+    public void run(){
+       w1.takewater("person1",10000);
+     }
+}
+class person2 extends Thread{
+    public Watertank w1;
+    public void run(){
+       w1.takewater("person2",120);
+     }
+}
+class person3 extends Thread{
+    public Watertank w1;
+    public void run(){
+       w1.takewater("person3",3000);
+     }
+}
+class synchronizedlab{
+  public static void main(String [] args){
+   Watertank w=new Watertank();
+   person1 p1=new person1();
+   person2 p2=new person2();
+person3 p3=new person3();
+p1.w1=w;
+p2.w1=w;
+p3.w1=w;
+p1.start();
+p2.start();
+p3.start();
+}
+}
+
