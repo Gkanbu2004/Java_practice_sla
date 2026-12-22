@@ -1,0 +1,35 @@
+import java.io.*;
+class Student{
+  private int rollno,mark;
+  private String name;
+  
+public int getRollno(){
+    return rollno;
+}
+public void setRollno(int rollno){
+ this.rollno=rollno;
+}
+public String getName(){
+    return name;
+}
+public void setName(String name){
+ this.name=name;
+}
+public int getMark(){
+    return mark;
+}
+public void setMark(int mark){
+ this.mark=mark;
+}
+}
+class Setter_task{
+   public static void main(String args[]){
+   Student s=new Student();
+   s.setRollno(100);
+   s.setName("gkmani");
+   s.setMark(99);
+  System.out.println("Rollno:"+s.getRollno());
+  System.out.println("Name:"+s.getName());
+ System.out.println("Mark:"+s.getMark());
+}
+}
